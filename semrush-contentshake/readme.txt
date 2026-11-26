@@ -1,63 +1,53 @@
-=== Semrush Content Toolkit ===
+=== Semrush Connector ===
 Contributors: Semrush
 Tags: ai, seo, content marketing, semrush
 Requires at least: 6.5
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.2.1
+Stable tag: 2.0.1
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.txt
 
-Create SEO-friendly content that brings traffic.
+The official Semrush plugin for WordPress. Connect your site to Semrush to optimize your content for better visibility across search and AI platforms.
 
 == Description ==
-The Semrush Content Toolkit is a smart AI writing tool that finds data-driven content for your website, creates SEO-ready briefs, and generates long-form content using real-time data.
 
-Use it to write articles for your blog, optimize your existing drafts, and guide the entire content creation process.
+Semrush Connector is the official Semrush plugin for WordPress. It links your site to your Semrush account so you can optimize your site content for better visibility using supported Semrush tools.
 
-It integrates with WordPress, allowing you to post articles created with the tool directly to your blog.
+Connect by going to Settings, copying the token, and pasting it into the connection widget on semrush.com. After that, you do the work in Semrush and send the results to your site when you're ready. Nothing changes on your site unless you send it from a connected Semrush tool.
+
+#### Who the Semrush Wordpress plugin is for
+
+* Content, SEO, and marketing teams who publish to WordPress and want to optimize their pages for visibility on search engines and AI answers
+* Site owners who use Semrush and want their work there to reach their site without copying and pasting
+* Administrators who need one official, approved connection between WordPress and Semrush
 
 #### Key Features
 
-* Find keyword and topic ideas for your website
-* Create SEO content briefs
-* Generate SEO-friendly long-form content
-* Edit and optimize your drafts
-* Generate AI images
-* Post directly to WordPress
+* **Official Semrush plugin.** Built and maintained by Semrush.
+* **Connect once.** Link your site from your WordPress dashboard and approve the connection in Semrush. No code required.
+* **Publish without copying and pasting.** Send finished content from a supported Semrush tool straight to your site.
+* **You control what reaches your site.** Content is sent only when you choose WordPress in a Semrush tool, and you can disconnect at any time.
 
-#### How does it work?
 
-Using the Semrush Content Toolkit plugin, you can publish articles created with the tool straight to your WordPress website.
+#### How it works
 
-To install the plugin, check this quick guide or follow the steps below:
+1. Install and activate Semrush Connector.
+2. Connect by going to Settings, copying the token, and pasting it into the connection widget on semrush.com.
+3. Log in to Semrush and approve the connection.
+4. In a supported Semrush tool, choose WordPress when you're ready to send content to your site.
 
-1. Click “Download” at the top of this page. The plugin will automatically save as a .zip file. You can also head to WordPress and search for the Semrush Content Toolkit in the “Plugins” tab.
-2. Log in to the admin area of your WordPress account
-3. Find “Plugins” in the main menu, and click on “Add New”
-4. Find and click “Upload Plugin” at the top of the page and select the .zip file.
-
-Once the plugin has been installed, go to “Settings”, find “Semrush Content Toolkit” and copy the connection token.
-
-Finally, log in to the Content Toolkit and paste the token to connect your WordPress site.
-
-To use WordPress integration once you have your article ready, click the “Share” button and choose the WordPress option.
-
-With just one click, you can publish your article directly to the WordPress site.
+To delete a connection, open "Manage connections" in connection widget on semrush.com and click the delete icon.
 
 == Installation ==
-1. Upload the entire `contentshake` folder to the `/wp-content/plugins/` directory;
-1. Activate the plugin through the \'Plugins\' menu in WordPress.
+
+1. Downloaded a .zip archive and extract its content to your PC.
+2. Upload the entire `contentshake` folder to the `/wp-content/plugins/` directory
+3. Activate the plugin through the \'Plugins\' menu in WordPress.
 
 == Screenshots ==
-1. Generate relevant content ideas with Semrush data
-2. Use AI to write content faster and paraphrase blocks of text
-3. Get data-driven suggestions for your content’s SEO, readability, and tone of voice
-4. Publish articles directly to WordPress without leaving the tool
-
-== Limits ==
-
-To use the Content Toolkit, you need to have a Semrush account and have a paid (or trial) account for the tool.
+1. A form in Semrush tools to connect your WordPress site.
+2. Create a connection to publish posts directly from Semrush.
 
 == See also ==
 

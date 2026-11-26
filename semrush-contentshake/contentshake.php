@@ -1,9 +1,9 @@
 <?php
 
 /**
- * Plugin Name: Semrush Content Toolkit
- * Description: Semrush Content Toolkit WordPress plugin
- * Version: 1.2.1
+ * Plugin Name: Semrush Connector
+ * Description: Semrush Connector WordPress plugin
+ * Version: 2.0.1
  * Requires at least: 6.5
  * Requires PHP: 7.4
  * Author: Semrush
@@ -208,7 +208,7 @@ class WP_Semrush_ContentShake {
             'type'       => 'object',
             'properties' => array(
                 'version' => array(
-                    'description' => 'Semrush Content Toolkit plugin version',
+                    'description' => 'Semrush Connector plugin version',
                     'type'        => 'string',
                     'readonly'    => true,
                 ),
@@ -525,7 +525,7 @@ class WP_Semrush_ContentShake {
      * Add settings page
      */
     public function add_settings_page() {
-        add_options_page( 'Semrush Content Toolkit Settings', 'Content Toolkit', 'manage_options', 'contentshake', array( $this, 'create_settings_page' ) );
+        add_options_page( 'Semrush Connector Settings', 'Semrush', 'manage_options', 'contentshake', array( $this, 'create_settings_page' ) );
     }
 
     /**

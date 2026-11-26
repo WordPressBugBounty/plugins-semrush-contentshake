@@ -1,0 +1,8 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 126' preserveAspectRatio='none'>
+    <linearGradient id='g' x2='0' y2='1'>
+        <stop offset='.14' stop-color='#e4e5f880'/>
+        <stop offset='.79' stop-color='#c190ff80'/>
+    </linearGradient>
+    <path d='M8 0 16 126H0z' fill='url(#g)'/>
+    <path d='M8 74 15.2 126H.8z' fill='#18f0bf80'/>
+</svg>
